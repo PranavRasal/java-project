@@ -1,0 +1,11 @@
+Test Name,Status,Reason
+TC01_validLogin,PASS,
+TC02_invalidLogin,PASS,
+TC03_verifyProductsPage,PASS,
+TC04_verifyProductName,PASS,
+TC05_addProductToCart,PASS,
+TC06_removeProductFromCart,PASS,
+TC07_successfulCheckout,PASS,
+TC08_wrongProductName,FAIL,Intentional failure: incorrect expected product name expected [Wrong Product Name] but found [Sauce Labs Backpack]
+TC09_wrongProductPrice,FAIL,Intentional failure: incorrect expected product price expected [$99.99] but found [$29.99]
+TC10_wrongCheckoutMessage,FAIL,Intentional failure: incorrect expected checkout message expected [Order Failed] but found [Thank you for your order!]

@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="7" failed="3" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-20T00:02:22 IST" name="Command line suite" finished-at="2026-12-20T00:02:38 IST" duration-ms="15743">
+    <groups>
+    </groups>
+    <test started-at="2026-12-20T00:02:22 IST" name="Command line test" finished-at="2026-12-20T00:02:38 IST" duration-ms="15743">
+      <class name="com.book.testcase.testcase">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:22 IST" name="launchBrowser" finished-at="2026-12-20T00:02:24 IST" duration-ms="1061" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="TC01_validLogin()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:24 IST" name="TC01_validLogin" finished-at="2026-12-20T00:02:24 IST" duration-ms="189" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC01_validLogin -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:24 IST" name="closeBrowser" finished-at="2026-12-20T00:02:24 IST" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:24 IST" name="launchBrowser" finished-at="2026-12-20T00:02:25 IST" duration-ms="638" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="TC02_invalidLogin()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:25 IST" name="TC02_invalidLogin" finished-at="2026-12-20T00:02:25 IST" duration-ms="157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC02_invalidLogin -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:25 IST" name="closeBrowser" finished-at="2026-12-20T00:02:25 IST" duration-ms="127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:25 IST" name="launchBrowser" finished-at="2026-12-20T00:02:25 IST" duration-ms="645" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="TC03_verifyProductsPage()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:25 IST" name="TC03_verifyProductsPage" finished-at="2026-12-20T00:02:26 IST" duration-ms="185" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC03_verifyProductsPage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:26 IST" name="closeBrowser" finished-at="2026-12-20T00:02:26 IST" duration-ms="132" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:26 IST" name="launchBrowser" finished-at="2026-12-20T00:02:26 IST" duration-ms="664" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="TC04_verifyProductName()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:26 IST" name="TC04_verifyProductName" finished-at="2026-12-20T00:02:27 IST" duration-ms="681" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC04_verifyProductName -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:27 IST" name="closeBrowser" finished-at="2026-12-20T00:02:27 IST" duration-ms="144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:27 IST" name="launchBrowser" finished-at="2026-12-20T00:02:28 IST" duration-ms="632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="TC05_addProductToCart()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:28 IST" name="TC05_addProductToCart" finished-at="2026-12-20T00:02:29 IST" duration-ms="1316" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC05_addProductToCart -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:29 IST" name="closeBrowser" finished-at="2026-12-20T00:02:29 IST" duration-ms="130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:29 IST" name="launchBrowser" finished-at="2026-12-20T00:02:30 IST" duration-ms="637" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="TC06_removeProductFromCart()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:30 IST" name="TC06_removeProductFromCart" finished-at="2026-12-20T00:02:31 IST" duration-ms="847" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC06_removeProductFromCart -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:31 IST" name="closeBrowser" finished-at="2026-12-20T00:02:31 IST" duration-ms="127" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:31 IST" name="launchBrowser" finished-at="2026-12-20T00:02:32 IST" duration-ms="634" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="TC07_successfulCheckout()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:32 IST" name="TC07_successfulCheckout" finished-at="2026-12-20T00:02:33 IST" duration-ms="1059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC07_successfulCheckout -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:33 IST" name="closeBrowser" finished-at="2026-12-20T00:02:33 IST" duration-ms="142" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:33 IST" name="launchBrowser" finished-at="2026-12-20T00:02:33 IST" duration-ms="628" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="TC08_wrongProductName()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:33 IST" name="TC08_wrongProductName" finished-at="2026-12-20T00:02:34 IST" duration-ms="206" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Intentional failure: incorrect expected product name expected [Wrong Product Name] but found [Sauce Labs Backpack]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Intentional failure: incorrect expected product name expected [Wrong Product Name] but found [Sauce Labs Backpack]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at com.book.testcase.testcase.TC08_wrongProductName(testcase.java:130)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at com.book.testcase.RunTestNG.main(RunTestNG.java:13)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC08_wrongProductName -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:34 IST" name="closeBrowser" finished-at="2026-12-20T00:02:34 IST" duration-ms="133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:34 IST" name="launchBrowser" finished-at="2026-12-20T00:02:35 IST" duration-ms="616" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="TC09_wrongProductPrice()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:35 IST" name="TC09_wrongProductPrice" finished-at="2026-12-20T00:02:35 IST" duration-ms="200" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Intentional failure: incorrect expected product price expected [$99.99] but found [$29.99]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Intentional failure: incorrect expected product price expected [$99.99] but found [$29.99]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at com.book.testcase.testcase.TC09_wrongProductPrice(testcase.java:145)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at com.book.testcase.RunTestNG.main(RunTestNG.java:13)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC09_wrongProductPrice -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:35 IST" name="closeBrowser" finished-at="2026-12-20T00:02:36 IST" duration-ms="145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:36 IST" name="launchBrowser" finished-at="2026-12-20T00:02:36 IST" duration-ms="632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="TC10_wrongCheckoutMessage()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:36 IST" name="TC10_wrongCheckoutMessage" finished-at="2026-12-20T00:02:38 IST" duration-ms="1518" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Intentional failure: incorrect expected checkout message expected [Order Failed] but found [Thank you for your order!]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Intentional failure: incorrect expected checkout message expected [Order Failed] but found [Thank you for your order!]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1590)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at com.book.testcase.testcase.TC10_wrongCheckoutMessage(testcase.java:165)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at com.book.testcase.RunTestNG.main(RunTestNG.java:13)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TC10_wrongCheckoutMessage -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:com.book.testcase.testcase@1dfe2924]" started-at="2026-12-20T00:02:38 IST" name="closeBrowser" finished-at="2026-12-20T00:02:38 IST" duration-ms="124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- com.book.testcase.testcase -->
+    </test> <!-- Command line test -->
+  </suite> <!-- Command line suite -->
+</testng-results>

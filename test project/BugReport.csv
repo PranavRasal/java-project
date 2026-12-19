@@ -1,0 +1,4 @@
+Bug ID,Test Case,Status,Severity,Priority,Duration (ms),Expected Result,Actual Result,Error Message,Screenshot File
+"BUG-001","TC08_wrongProductName","FAIL","Low (Intentional)","Low","206","Wrong Product Name","Sauce Labs Backpack","Intentional failure: incorrect expected product name expected [Wrong Product Name] but found [Sauce Labs Backpack]","TC08_wrongProductName.png"
+"BUG-002","TC09_wrongProductPrice","FAIL","Low (Intentional)","Low","200","$99.99","$29.99","Intentional failure: incorrect expected product price expected [$99.99] but found [$29.99]","TC09_wrongProductPrice.png"
+"BUG-003","TC10_wrongCheckoutMessage","FAIL","Low (Intentional)","Low","1518","Order Failed","Thank you for your order!","Intentional failure: incorrect expected checkout message expected [Order Failed] but found [Thank you for your order!]","TC10_wrongCheckoutMessage.png"

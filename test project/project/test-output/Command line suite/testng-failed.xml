@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Command line suite]">
+  <test thread-count="5" name="Command line test(failed)">
+    <classes>
+      <class name="com.book.testcase.testcase">
+        <methods>
+          <include name="TC10_wrongCheckoutMessage"/>
+          <include name="TC09_wrongProductPrice"/>
+          <include name="launchBrowser"/>
+          <include name="TC08_wrongProductName"/>
+          <include name="closeBrowser"/>
+        </methods>
+      </class> <!-- com.book.testcase.testcase -->
+    </classes>
+  </test> <!-- Command line test(failed) -->
+</suite> <!-- Failed suite [Command line suite] -->
